@@ -1,0 +1,17 @@
+{
+  "name": "airbnb-clone",
+  "version": "1.0.0",
+  "description": "Full-stack Airbnb clone with backend, frontend, and admin dashboard",
+  "scripts": {
+    "dev": "concurrently -n backend,frontend,admin -c blue,green,magenta \"cd backend && npm run dev\" \"cd frontend && npm run dev\" \"cd admin && npm run dev\"",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install && cd ../admin && npm install",
+    "seed": "cd backend && npm run seed",
+    "start:backend": "cd backend && npm start",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:admin": "cd admin && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

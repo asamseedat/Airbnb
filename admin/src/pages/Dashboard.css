@@ -1,0 +1,389 @@
+.dashboard-page {
+  min-height: 100vh;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-content {
+  padding: 32px 0 64px;
+  flex: 1;
+}
+
+.dashboard-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.dashboard-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 24px;
+}
+
+.dashboard-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+  background-color: #fff0f0;
+  border: 1px solid #ffcdd2;
+  border-radius: 8px;
+  color: #FF385C;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.dashboard-error-dismiss {
+  margin-left: auto;
+  padding: 4px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #FF385C;
+  background: none;
+  border: 1px solid #FF385C;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dashboard-error-dismiss:hover {
+  background-color: #FF385C;
+  color: #fff;
+}
+
+.dashboard-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 0;
+  gap: 16px;
+}
+
+.dashboard-loading p {
+  color: #717171;
+  font-size: 15px;
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #eee;
+  border-top-color: #FF385C;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.dashboard-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 0;
+  text-align: center;
+  gap: 8px;
+}
+
+.dashboard-empty h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+}
+
+.dashboard-empty p {
+  color: #717171;
+  font-size: 15px;
+}
+
+.dashboard-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.listing-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 0;
+  position: relative;
+}
+
+.listing-card-image {
+  position: relative;
+  width: 160px;
+  min-width: 160px;
+  height: 120px;
+  border-radius: 12px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.listing-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.listing-card-heart {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s ease;
+}
+
+.listing-card-heart:hover {
+  transform: scale(1.1);
+}
+
+.listing-card-info {
+  flex: 1;
+  padding: 4px 0;
+}
+
+.listing-card-category {
+  font-size: 13px;
+  color: #717171;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.listing-card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 4px;
+}
+
+.listing-card-details {
+  font-size: 14px;
+  color: #717171;
+  margin-bottom: 2px;
+}
+
+.listing-card-amenities {
+  font-size: 14px;
+  color: #717171;
+  margin-bottom: 6px;
+}
+
+.listing-card-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.listing-card-rating-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: #222;
+}
+
+.listing-card-rating-count {
+  font-size: 13px;
+  color: #717171;
+}
+
+.listing-card-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+  min-width: 140px;
+  padding: 4px 0;
+  align-self: stretch;
+}
+
+.listing-card-price {
+  text-align: right;
+}
+
+.listing-card-price-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: #222;
+}
+
+.listing-card-price-label {
+  font-size: 14px;
+  color: #717171;
+  font-weight: 400;
+}
+
+.listing-card-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.listing-btn {
+  padding: 8px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #fff;
+  min-width: 100px;
+  text-align: center;
+}
+
+.listing-btn-update {
+  background-color: #FF385C;
+}
+
+.listing-btn-update:hover {
+  background-color: #e0314f;
+}
+
+.listing-btn-delete {
+  background-color: #FF385C;
+}
+
+.listing-btn-delete:hover {
+  background-color: #e0314f;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 24px;
+  animation: fadeIn 0.15s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  padding: 36px;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  animation: modalSlide 0.2s ease;
+}
+
+@keyframes modalSlide {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.modal-icon {
+  margin-bottom: 16px;
+}
+
+.modal-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.modal-text {
+  font-size: 14px;
+  color: #717171;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.modal-btn {
+  padding: 11px 28px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.modal-btn-cancel {
+  background-color: #f7f7f7;
+  color: #222;
+  border: 1px solid #ddd;
+}
+
+.modal-btn-cancel:hover {
+  background-color: #eee;
+}
+
+.modal-btn-delete {
+  background-color: #FF385C;
+  color: #fff;
+}
+
+.modal-btn-delete:hover {
+  background-color: #e0314f;
+}
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 0 16px;
+  }
+
+  .listing-card {
+    flex-direction: column;
+  }
+
+  .listing-card-image {
+    width: 100%;
+    height: 200px;
+  }
+
+  .listing-card-right {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-width: unset;
+    padding: 0 0 8px;
+  }
+
+  .dashboard-title {
+    font-size: 18px;
+  }
+}

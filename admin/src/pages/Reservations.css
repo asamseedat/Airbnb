@@ -1,0 +1,273 @@
+.reservations-page {
+  min-height: 100vh;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.reservations-content {
+  padding: 32px 0 64px;
+  flex: 1;
+}
+
+.reservations-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.reservations-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 24px;
+}
+
+.reservations-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+  background-color: #fff0f0;
+  border: 1px solid #ffcdd2;
+  border-radius: 8px;
+  color: #FF385C;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.reservations-error-dismiss {
+  margin-left: auto;
+  padding: 4px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #FF385C;
+  background: none;
+  border: 1px solid #FF385C;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.reservations-error-dismiss:hover {
+  background-color: #FF385C;
+  color: #fff;
+}
+
+.reservations-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 0;
+  gap: 16px;
+}
+
+.reservations-loading p {
+  color: #717171;
+  font-size: 15px;
+}
+
+.reservations-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #eee;
+  border-top-color: #FF385C;
+  border-radius: 50%;
+  animation: spinRes 0.8s linear infinite;
+}
+
+@keyframes spinRes {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.reservations-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 0;
+  text-align: center;
+  gap: 8px;
+}
+
+.reservations-empty h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+}
+
+.reservations-empty p {
+  color: #717171;
+  font-size: 15px;
+}
+
+.reservations-table-wrapper {
+  overflow-x: auto;
+}
+
+.reservations-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.reservations-table thead tr {
+  border-bottom: 2px solid #222;
+}
+
+.reservations-table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 700;
+  color: #222;
+  white-space: nowrap;
+}
+
+.reservations-table td {
+  padding: 14px 16px;
+  font-size: 14px;
+  color: #484848;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+
+.reservations-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.reservations-delete-btn {
+  padding: 6px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  background-color: #FF385C;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 80px;
+  text-align: center;
+}
+
+.reservations-delete-btn:hover {
+  background-color: #e0314f;
+}
+
+.modal-overlay-res {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 24px;
+  animation: fadeInRes 0.15s ease;
+}
+
+@keyframes fadeInRes {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-card-res {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  padding: 36px;
+  max-width: 440px;
+  width: 100%;
+  text-align: center;
+  animation: modalSlideRes 0.2s ease;
+}
+
+@keyframes modalSlideRes {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.modal-icon-res {
+  margin-bottom: 16px;
+}
+
+.modal-title-res {
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.modal-text-res {
+  font-size: 14px;
+  color: #717171;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.modal-actions-res {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.modal-btn-res {
+  padding: 11px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.modal-btn-keep {
+  background-color: #f7f7f7;
+  color: #222;
+  border: 1px solid #ddd;
+}
+
+.modal-btn-keep:hover {
+  background-color: #eee;
+}
+
+.modal-btn-cancel-confirm {
+  background-color: #FF385C;
+  color: #fff;
+}
+
+.modal-btn-cancel-confirm:hover {
+  background-color: #e0314f;
+}
+
+@media (max-width: 768px) {
+  .reservations-container {
+    padding: 0 16px;
+  }
+
+  .reservations-title {
+    font-size: 18px;
+  }
+
+  .reservations-table {
+    min-width: 600px;
+  }
+}
+
+@media (max-width: 480px) {
+  .modal-actions-res {
+    flex-direction: column;
+  }
+}

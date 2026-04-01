@@ -1,0 +1,372 @@
+.home-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.hero-banner {
+  width: 100%;
+  height: 65vh;
+  background: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600') center / cover no-repeat;
+  position: relative;
+}
+
+.hero-overlay {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0.55) 100%);
+}
+
+[data-theme="dark"] .hero-overlay {
+  background: linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.75) 100%);
+}
+
+.hero-title {
+  color: #fff;
+  font-size: 48px;
+  font-weight: 700;
+  text-align: center;
+  max-width: 600px;
+  line-height: 1.15;
+  text-shadow: 0 2px 16px rgba(0,0,0,0.4);
+}
+
+.hero-btn {
+  background: #fff;
+  color: #222;
+  border: none;
+  border-radius: 24px;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+[data-theme="dark"] .hero-btn {
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 2px 12px rgba(255,56,92,0.4);
+}
+
+.hero-btn:hover {
+  transform: scale(1.04);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+}
+
+[data-theme="dark"] .hero-btn:hover {
+  box-shadow: 0 4px 20px rgba(255,56,92,0.5);
+}
+
+.inspiration-section {
+  max-width: 1760px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 48px 40px 0;
+}
+
+.section-heading {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 24px;
+}
+
+.inspiration-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.inspiration-card {
+  cursor: pointer;
+}
+
+.inspiration-card-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.inspiration-card-city {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--black);
+  margin-top: 8px;
+}
+
+.inspiration-card-distance {
+  font-size: 14px;
+  color: var(--dark-light);
+  margin-top: 2px;
+}
+
+.home-main {
+  max-width: 1760px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 24px 40px 48px;
+  flex: 1;
+}
+
+.accommodations-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px 24px;
+  row-gap: 40px;
+}
+
+.loading-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px 24px;
+  row-gap: 40px;
+}
+
+.skeleton-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.skeleton-image {
+  width: 100%;
+  padding-top: 100%;
+  border-radius: var(--radius-md);
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.skeleton-text {
+  height: 14px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.skeleton-text-lg {
+  width: 80%;
+  height: 16px;
+  margin-top: 4px;
+}
+
+.skeleton-text-sm {
+  width: 50%;
+}
+
+.skeleton-text-md {
+  width: 35%;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.home-error,
+.home-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 24px;
+  gap: 16px;
+}
+
+.home-error p,
+.home-empty p {
+  color: var(--dark-light);
+  font-size: 16px;
+}
+
+.home-empty h2 {
+  font-size: 22px;
+}
+
+.retry-button,
+.clear-filter-button {
+  padding: 12px 24px;
+  background: var(--black);
+  color: var(--white);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--transition);
+}
+
+.retry-button:hover,
+.clear-filter-button:hover {
+  background: var(--dark);
+}
+
+.hosting-banner {
+  background: linear-gradient(to right, #E61E4D, #D70466);
+  margin-top: 48px;
+}
+
+.hosting-banner-content {
+  max-width: 1760px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 400px;
+  overflow: hidden;
+}
+
+.hosting-banner-text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.hosting-banner-text h2 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #fff;
+  max-width: 400px;
+  line-height: 1.15;
+}
+
+.hosting-banner-btn {
+  background: #fff;
+  color: #222;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  width: fit-content;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.hosting-banner-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.hosting-banner-img-wrapper {
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+}
+
+.hosting-banner-img {
+  height: 360px;
+  width: 360px;
+  object-fit: cover;
+  border-radius: 16px 16px 0 0;
+}
+
+@media (max-width: 1128px) {
+  .accommodations-grid,
+  .loading-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .inspiration-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .section-heading {
+    font-size: 24px;
+  }
+
+  .inspiration-section {
+    padding: 32px 24px 0;
+  }
+
+  .inspiration-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .accommodations-grid,
+  .loading-grid {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 32px;
+  }
+
+  .home-main {
+    padding: 16px 24px 32px;
+  }
+
+  .hosting-banner-content {
+    height: 320px;
+    padding: 0 24px;
+  }
+
+  .hosting-banner-text h2 {
+    font-size: 36px;
+  }
+
+  .hosting-banner-img {
+    height: 280px;
+    width: 280px;
+  }
+}
+
+@media (max-width: 550px) {
+  .hero-banner {
+    height: 50vh;
+  }
+
+  .hero-title {
+    font-size: 28px;
+    padding: 0 24px;
+  }
+
+  .inspiration-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .accommodations-grid,
+  .loading-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hosting-banner-content {
+    height: auto;
+    flex-direction: column;
+    padding: 40px 24px 0;
+    text-align: center;
+  }
+
+  .hosting-banner-text {
+    align-items: center;
+  }
+
+  .hosting-banner-text h2 {
+    font-size: 28px;
+  }
+
+  .hosting-banner-img {
+    height: 240px;
+    width: 240px;
+    margin-top: 32px;
+  }
+}
