@@ -53,6 +53,10 @@ export default function Home() {
   return (
     <div className="home-page">
       <Header />
+      <CategoryBar
+        selectedCategory={selectedCategory}
+        onSelectCategory={setSelectedCategory}
+      />
 
       <section className="hero-banner">
         <div className="hero-overlay">
@@ -95,11 +99,6 @@ export default function Home() {
           </div>
         </section>
       )}
-
-      <CategoryBar
-        selectedCategory={selectedCategory}
-        onSelectCategory={setSelectedCategory}
-      />
 
       <main className="home-main">
         {loading ? (
